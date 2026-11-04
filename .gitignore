@@ -1,7 +1,5 @@
 
 node_modules/
-.env
-.env.*
 !.env.example
 dist/
 build/
@@ -9,3 +7,4 @@ coverage/
 .next/
 .DS_Store
 npm-debug.log*
+config.bat
